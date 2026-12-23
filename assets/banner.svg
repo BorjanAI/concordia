@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#14244f"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="flowA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="flowB" gradientUnits="userSpaceOnUse" x1="988" y1="170" x2="1072" y2="170">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="flowC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#grid)"/>
+
+  <text x="64" y="104" font-size="68" font-weight="700" fill="#ffffff" letter-spacing="1">Concordia</text>
+  <text x="66" y="146" font-size="23" fill="#c7d2fe">Payment reconciliation → ERP journals, end to end.</text>
+  <text x="66" y="176" font-size="18" fill="#94a3b8">Fetches the files. Matches every transaction. Posts the journals. Proves every cent.</text>
+
+  <g font-size="15" font-weight="600">
+    <rect x="64" y="208" width="232" height="38" rx="19" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="180" y="232" text-anchor="middle" fill="#ffffff">Millions of rows a month</text>
+    <rect x="308" y="208" width="206" height="38" rx="19" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="411" y="232" text-anchor="middle" fill="#ffffff">Any ERP · file or API</text>
+    <rect x="526" y="208" width="186" height="38" rx="19" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="619" y="232" text-anchor="middle" fill="#ffffff">Scheduled posting</text>
+    <rect x="64" y="258" width="186" height="38" rx="19" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="157" y="282" text-anchor="middle" fill="#ffffff">Proven to the cent</text>
+    <rect x="262" y="258" width="196" height="38" rx="19" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="360" y="282" text-anchor="middle" fill="#ffffff">Never posts twice</text>
+    <rect x="470" y="258" width="186" height="38" rx="19" fill="#34d399" fill-opacity="0.18" stroke="#34d399" stroke-opacity="0.6"/>
+    <text x="563" y="282" text-anchor="middle" fill="#d1fae5">100+ hours saved</text>
+  </g>
+
+  <!-- three sources becoming one proven journal in the ERP -->
+  <g font-size="13" fill="#e0e7ff">
+    <rect x="812" y="62" width="176" height="44" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#60a5fa" stroke-opacity="0.7"/>
+    <text x="900" y="81" text-anchor="middle">Payment provider files</text>
+    <text x="900" y="98" text-anchor="middle" font-size="11" fill="#93c5fd">fetched daily · SFTP / API</text>
+    <rect x="812" y="148" width="176" height="44" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#34d399" stroke-opacity="0.7"/>
+    <text x="900" y="167" text-anchor="middle">Platform ledger</text>
+    <text x="900" y="184" text-anchor="middle" font-size="11" fill="#6ee7b7">every customer payment</text>
+    <rect x="812" y="234" width="176" height="44" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#fbbf24" stroke-opacity="0.7"/>
+    <text x="900" y="253" text-anchor="middle">Fee contracts</text>
+    <text x="900" y="270" text-anchor="middle" font-size="11" fill="#fcd34d">every fee, every day</text>
+  </g>
+  <path d="M988 84 C1035 84 1040 170 1072 170" fill="none" stroke="url(#flowA)" stroke-width="4"/>
+  <path d="M988 170 L1072 170" fill="none" stroke="url(#flowB)" stroke-width="4"/>
+  <path d="M988 256 C1035 256 1040 170 1072 170" fill="none" stroke="url(#flowC)" stroke-width="4"/>
+  <circle cx="1102" cy="170" r="30" fill="#16a34a" fill-opacity="0.25" stroke="#34d399" stroke-width="2.5"/>
+  <path d="M1088 171 L1098 181 L1117 160" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1132 170 L1160 170" stroke="#ffffff" stroke-opacity="0.6" stroke-width="3"/>
+  <path d="M1156 164 L1164 170 L1156 176" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="1168" y="146" width="72" height="48" rx="10" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.5"/>
+  <text x="1204" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">ERP</text>
+  <text x="1204" y="185" text-anchor="middle" font-size="11" fill="#c7d2fe">journals</text>
+</svg>

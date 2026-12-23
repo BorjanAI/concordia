@@ -1,0 +1,10 @@
+column,source,format
+JournalReference,key,
+Company,entity,
+PostingDate,day,%Y-%m-%d
+LineNo,line_no,
+Account,account,
+Currency,currency,
+Debit,debit,
+Credit,credit,
+Description,text,

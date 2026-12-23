@@ -1,0 +1,5 @@
+entity,name,functional_currency
+ENT-A,Northwind Europe Ltd,EUR
+ENT-B,Northwind UK Ltd,GBP
+ENT-C,Northwind Nordic AB,SEK
+ENT-D,Northwind Canada Inc,CAD

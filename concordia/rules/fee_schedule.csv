@@ -1,0 +1,10 @@
+provider,kind,currency,channel,pct,fixed
+Cardinal Pay,deposit,*,Card payment,1.40,0.10
+Cardinal Pay,withdrawal,*,Card payout (original credit),0.00,0.50
+Quill Wallet,deposit,EUR,Wallet load,3.50,0.25
+Quill Wallet,deposit,NOK,Wallet load,3.50,2.50
+Quill Wallet,withdrawal,EUR,Wallet payout,1.00,1.00
+Quill Wallet,withdrawal,NOK,Wallet payout,1.00,10.00
+Lumen Open Banking,deposit,*,Instant bank payment,0.60,0.00
+Lumen Open Banking,withdrawal,*,Instant bank payout,0.00,0.35
+Tally Vouchers,deposit,*,Prepaid voucher,8.00,0.00

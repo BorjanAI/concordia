@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="300" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#0f172a">A day in Concordia</text>
+  <text x="40" y="68" font-size="14" fill="#64748b">Every step can run without a person. People only look at what Concordia could not explain.</text>
+
+  <g font-size="13" fill="#334155">
+    <!-- 1 fetch -->
+    <rect x="40" y="92" width="182" height="150" rx="12" fill="#ffffff" stroke="#60a5fa" stroke-width="2"/>
+    <circle cx="66" cy="118" r="14" fill="#60a5fa"/><text x="66" y="123" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+    <text x="88" y="123" font-size="16" font-weight="700" fill="#0f172a">Fetch</text>
+    <text x="56" y="156">Provider files collected</text>
+    <text x="56" y="174">every morning by SFTP</text>
+    <text x="56" y="192">and API scripts</text>
+
+    <!-- 2 load -->
+    <rect x="246" y="92" width="182" height="150" rx="12" fill="#ffffff" stroke="#818cf8" stroke-width="2"/>
+    <circle cx="272" cy="118" r="14" fill="#818cf8"/><text x="272" y="123" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+    <text x="294" y="123" font-size="16" font-weight="700" fill="#0f172a">Load</text>
+    <text x="262" y="156">Each file recognised by</text>
+    <text x="262" y="174">its header and read once.</text>
+    <text x="262" y="192">Late, re-issued or</text>
+    <text x="262" y="210">missing files handled</text>
+
+    <!-- 3 reconcile -->
+    <rect x="452" y="92" width="182" height="150" rx="12" fill="#ffffff" stroke="#34d399" stroke-width="2"/>
+    <circle cx="478" cy="118" r="14" fill="#34d399"/><text x="478" y="123" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+    <text x="500" y="123" font-size="16" font-weight="700" fill="#0f172a">Reconcile</text>
+    <text x="468" y="156">Every transaction matched</text>
+    <text x="468" y="174">in 3 passes. Each break:</text>
+    <text x="468" y="192">timing, ticket or flagged</text>
+
+    <!-- 4 fees -->
+    <rect x="658" y="92" width="182" height="150" rx="12" fill="#ffffff" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="684" cy="118" r="14" fill="#f59e0b"/><text x="684" y="123" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+    <text x="706" y="123" font-size="16" font-weight="700" fill="#0f172a">Check fees</text>
+    <text x="674" y="156">Every fee compared with</text>
+    <text x="674" y="174">the contract, the day it</text>
+    <text x="674" y="192">is charged</text>
+
+    <!-- 5 journal + prove -->
+    <rect x="864" y="92" width="182" height="150" rx="12" fill="#ffffff" stroke="#f472b6" stroke-width="2"/>
+    <circle cx="890" cy="118" r="14" fill="#f472b6"/><text x="890" y="123" text-anchor="middle" fill="#fff" font-weight="700">5</text>
+    <text x="912" y="123" font-size="16" font-weight="700" fill="#0f172a">Journal + prove</text>
+    <text x="880" y="156">Balanced journals per</text>
+    <text x="880" y="174">provider, company,</text>
+    <text x="880" y="192">currency and day.</text>
+    <text x="880" y="210">Controls must pass</text>
+
+    <!-- 6 post -->
+    <rect x="1070" y="92" width="170" height="150" rx="12" fill="#0f172a" stroke="#0f172a" stroke-width="2"/>
+    <circle cx="1096" cy="118" r="14" fill="#34d399"/><text x="1096" y="123" text-anchor="middle" fill="#0f172a" font-weight="700">6</text>
+    <text x="1118" y="123" font-size="16" font-weight="700" fill="#ffffff">Post</text>
+    <text x="1086" y="156" fill="#e2e8f0">To any ERP, by file</text>
+    <text x="1086" y="174" fill="#e2e8f0">or API. On a schedule</text>
+    <text x="1086" y="192" fill="#e2e8f0">or in one click.</text>
+    <text x="1086" y="210" fill="#6ee7b7">Never twice.</text>
+  </g>
+
+  <g stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)">
+    <path d="M222 167 L244 167"/><path d="M428 167 L450 167"/><path d="M634 167 L656 167"/>
+    <path d="M840 167 L862 167"/><path d="M1046 167 L1068 167"/>
+  </g>
+  <text x="40" y="276" font-size="13" fill="#64748b">Breaks become tickets · a coverage map shows which provider, company and day has data · every action goes to an audit log</text>
+</svg>

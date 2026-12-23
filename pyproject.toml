@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concordia-reconciliation"
+version = "1.0.0"
+description = "Payment-provider reconciliation and ERP journal automation, demonstrated on synthetic data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Borjan Kiselovski" }]
+dependencies = []
+keywords = ["reconciliation", "accounting", "finance", "payments", "erp", "journal", "fintech", "automation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.scripts]
+concordia = "concordia.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["concordia*"]
+
+[tool.setuptools.package-data]
+concordia = ["rules/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]

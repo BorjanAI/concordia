@@ -1,0 +1,5 @@
+provider,archetype,file_format,clock_utc_offset,fallback_match,publishes_weekends,aliases
+Cardinal Pay,Card acquirer,CSV per UTC day for all merchant accounts,0,,yes,CardinalPay;Cardinal
+Quill Wallet,E-wallet,CSV with a title line; the file named D+1 holds day D,0,,yes,QuillPay;Quill
+Lumen Open Banking,Open banking,JSON from an API per account and day,1,amount_date,yes,Lumen;LumenOB
+Tally Vouchers,Prepaid vouchers,Semicolon text file with decimal commas; weekdays only,-5,amount_time,no,Tally

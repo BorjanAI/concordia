@@ -1,0 +1,10 @@
+provider,account_id,entity,currency,clearing_account
+Cardinal Pay,CP-EUR-001,ENT-A,EUR,1110
+Cardinal Pay,CP-GBP-001,ENT-B,GBP,1111
+Cardinal Pay,CP-SEK-001,ENT-C,SEK,1112
+Cardinal Pay,CP-CAD-001,ENT-D,CAD,1113
+Quill Wallet,QW-EUR,ENT-A,EUR,1120
+Quill Wallet,QW-NOK,ENT-C,NOK,1121
+Lumen Open Banking,LOB-EUR,ENT-A,EUR,1130
+Lumen Open Banking,LOB-GBP,ENT-B,GBP,1131
+Tally Vouchers,TV-CAD,ENT-D,CAD,1140

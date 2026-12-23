@@ -1,0 +1,11 @@
+setting,value,meaning
+platform_clock_utc_offset,1,The clock of the platform ledger (hours from UTC)
+wallet_account,2100,Customer wallet liability
+cash_in_transit_account,1190,Cash in transit (the gap between the platform ledger and the provider files)
+deposit_fee_account,6100,Payment fees on deposits
+withdrawal_fee_account,6110,Payment fees on withdrawals
+month_edge_days,2,Unmatched items in the first / last N days of the month are timing (in transit); others open a ticket
+fee_tolerance,0.01,Largest fee difference accepted as rounding
+time_match_minutes,10,Amount + time matching window for providers that never return the reference
+erp_file_separator,comma,"Journal import files: comma, semicolon, tab or pipe"
+erp_file_decimal_mark,.,"Journal import files: decimal mark (. or ,)"

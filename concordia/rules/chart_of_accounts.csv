@@ -1,0 +1,14 @@
+account,name,type
+1110,Cardinal Pay EUR clearing,asset
+1111,Cardinal Pay GBP clearing,asset
+1112,Cardinal Pay SEK clearing,asset
+1113,Cardinal Pay CAD clearing,asset
+1120,Quill Wallet EUR clearing,asset
+1121,Quill Wallet NOK clearing,asset
+1130,Lumen Open Banking EUR clearing,asset
+1131,Lumen Open Banking GBP clearing,asset
+1140,Tally Vouchers CAD clearing,asset
+1190,Cash in transit,asset
+2100,Customer wallet liability,liability
+6100,Payment fees - deposits,expense
+6110,Payment fees - withdrawals,expense
