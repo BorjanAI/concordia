@@ -5,6 +5,8 @@
     python -m concordia run FOLDER... --post the same, then post the ready journals to the ERP - built to run
                                              unattended on a schedule (cron / Windows Task Scheduler)
     python -m concordia benchmark --rows N   generate N synthetic transactions and time the whole run
+    python -m concordia agent-bench          an AI-agent benchmark: an agent reconciles a synthetic month and is graded
+                                             automatically (see docs/AGENT_BENCHMARK.md)
 """
 from __future__ import annotations
 
@@ -18,6 +20,7 @@ from datetime import datetime
 from pathlib import Path
 
 from . import checks, erp as erp_mod, pipeline, report, synth
+from .agentbench import command as agent_bench
 from .posting import FakeERP, Poster
 from .rules import load_rules
 
@@ -235,11 +238,16 @@ def main(argv=None) -> int:
     b = sub.add_parser("benchmark", help="time a synthetic month with ROWS platform transactions")
     b.add_argument("--rows", type=int, default=1_000_000)
     b.add_argument("--keep", type=Path, default=None, help="keep the generated files in this folder")
+    a = sub.add_parser("agent-bench", help="an AI-agent benchmark: an agent reconciles a synthetic month and is "
+                                           "graded automatically")
+    agent_bench.add_arguments(a)
     args = ap.parse_args(argv)
     if args.command == "demo":
         return demo(args.out, args.month, args.seed, args.assets)
     if args.command == "benchmark":
         return benchmark(args.rows, args.keep)
+    if args.command == "agent-bench":
+        return agent_bench.run(args)
     return run(args.folders, args.out, args.post, args.erp, args.erp_url)
 
 
