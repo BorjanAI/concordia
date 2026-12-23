@@ -86,6 +86,8 @@ of it today (see [Built for any business](#built-for-any-business-that-takes-pay
 | | |
 |---:|---|
 | **100+ hours** | of manual reconciliation and journal work saved so far (my own estimate) |
+| **40 → 1-3 days** | time to catch a missing deposit: from up to 40 days to 1-3 days |
+| **1 vendor contract** | cancelled: Concordia now does that work in-house |
 | **19** | payment providers, each with its own file format, read by one small reader each |
 | **35-40** | balanced journals prepared every day, posted to the ERP in one click (650+ through its API so far) |
 | **0** | differences between journal amounts and the providers' own files in 500+ final checks over the first two weeks of live use |
@@ -101,7 +103,7 @@ are not journalised yet, and some provider files are still downloaded by hand.
 |---|---|---|
 | **Reconciliation** | Monthly, after the close, in spreadsheets | Daily and automatic, per provider, company and currency |
 | **Provider files** | Downloaded and opened by hand | Most fetched by scripts; every file recognised by its header and loaded once |
-| **Breaks** | Found weeks later | Found within a day: each one is timing, a ticket or flagged |
+| **Breaks** | Missing deposits found up to 40 days later | Found in 1-3 days: each one is timing, a ticket or flagged |
 | **Journals** | Typed up per provider and month | 35-40 balanced journals a day, generated from the data |
 | **Posting** | Manual ERP upload | One click, through the ERP's API, built so that nothing posts twice |
 | **Fees** | Checked invoice by invoice, when there was time | Fees in the provider files compared with the contract, transaction by transaction |
@@ -303,6 +305,11 @@ Claude Code wrote the software. I tested each stage against real files and again
 before. A second AI model reviewed changes to the matching rules and the fee logic, and each stage before it was
 declared done.
 
+When a number is wrong, I don't guess. I put the journal line next to the provider's own file and the ledger, find
+the exact rows that differ, work out which rule caused it, and have the AI fix that rule. Then I re-run the check
+against the files until it ties to the cent. That's how the own-day rule was found: one day's journal didn't match
+one provider's file, and the gap turned out to be time zones.
+
 The full playbook, including what worked, what didn't, and the guardrails I'd insist on, is in
 [How I built it with AI](docs/BUILT_WITH_AI.md).
 
@@ -338,7 +345,7 @@ python -m unittest discover -s tests       # or: pytest
 
 **Borjan Kiselovski**, Treasury Accountant and Finance Team Lead.
 I like turning month-end pain into systems that run themselves.
-https://www.linkedin.com/in/borjan-k-a41215395/
+[LinkedIn](https://www.linkedin.com/in/borjan-k-a41215395/) · [GitHub](https://github.com/BorjanAI)
 
 ---
 
