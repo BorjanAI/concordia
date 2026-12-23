@@ -165,7 +165,7 @@ Want to adapt this open-source version to your business? Get in touch (see [Abou
 ## See it run (30 seconds, no installs)
 
 ```bash
-git clone https://github.com/<your-username>/concordia.git
+git clone https://github.com/BorjanAI/concordia.git
 cd concordia
 python -m concordia demo
 ```
@@ -338,7 +338,7 @@ python -m unittest discover -s tests       # or: pytest
 
 **Borjan Kiselovski**, Treasury Accountant and Finance Team Lead.
 I like turning month-end pain into systems that run themselves.
-<!-- TODO: add your LinkedIn link, e.g. [LinkedIn](https://www.linkedin.com/in/your-handle) -->
+https://www.linkedin.com/in/borjan-k-a41215395/
 
 ---
 
