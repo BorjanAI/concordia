@@ -10,7 +10,7 @@
 <p align="center">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB">
   <img alt="Zero dependencies" src="https://img.shields.io/badge/dependencies-0-2ea44f">
-  <img alt="35 tests" src="https://img.shields.io/badge/tests-35%20passing-2ea44f">
+  <img alt="66 tests" src="https://img.shields.io/badge/tests-66%20passing-2ea44f">
   <img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-blue">
   <img alt="Built with Claude Code" src="https://img.shields.io/badge/built%20with-Claude%20Code-d97757">
 </p>
@@ -218,6 +218,19 @@ Want to see the scale for yourself?
 python -m concordia benchmark --rows 1000000      # about 2 million rows: reconciled in under a minute, plus ~40 s to generate them
 ```
 
+## Test an AI agent on it
+
+Concordia doubles as a benchmark for AI agents. It hands an agent a month of messy, synthetic payment files with
+problems planted in them, and grades the agent's reconciliation automatically: every item, every journal line to the
+cent, every fee break, and the controls Concordia runs on its own output. No AI judges another AI.
+
+```bash
+python -m concordia agent-bench                   # two offline baselines - no key, no internet
+python -m concordia agent-bench --agent claude    # Claude, with your own ANTHROPIC_API_KEY
+```
+
+The task, the answer format and the grading are explained in [AI-agent benchmark](docs/AGENT_BENCHMARK.md).
+
 ---
 
 ## How it works
@@ -288,7 +301,7 @@ re-issued file the newest version wins. An unknown file is reported and never gu
 stops the run.
 
 More detail: [Architecture](docs/ARCHITECTURE.md) · [Reconciliation rules](docs/RECONCILIATION_RULES.md) ·
-[Case study](docs/CASE_STUDY.md) · [ROI](docs/ROI.md)
+[Case study](docs/CASE_STUDY.md) · [ROI](docs/ROI.md) · [AI-agent benchmark](docs/AGENT_BENCHMARK.md)
 
 ---
 
@@ -319,6 +332,7 @@ The full playbook, including what worked, what didn't, and the guardrails I'd in
 concordia/
   adapters/        one reader per provider file format (card CSV, e-wallet report, open-banking JSON, voucher text)
   rules/           the lookup tables: providers, accounts, entities, chart of accounts, fee schedule, ERP layout, settings
+  agentbench/      the AI-agent benchmark: task, agents (engine, naive, Claude), grader, report
   model.py         the common transaction layout
   ledger.py        platform-ledger rules: adjustment attribution, reversal netting
   matching.py      the three-pass matching engine and exception classification
@@ -327,11 +341,11 @@ concordia/
   posting.py       idempotent ERP posting: statuses, fingerprints, corrections
   erp.py           ERP connectors: journal import file, REST API, and a fake ERP for the demo
   checks.py        the controls
-  cli.py           demo, run (with --post for scheduled posting) and benchmark
+  cli.py           demo, run (with --post for scheduled posting), benchmark and agent-bench
   report.py        dashboard, coverage map, CSV exports
   synth.py         the synthetic month generator
-tests/             35 tests: readers, matching, journals, posting, ERP connectors, scheduled runs, end to end
-docs/              architecture, rules, case study, ROI, how it was built
+tests/             66 tests: readers, matching, journals, posting, ERP connectors, scheduled runs, end to end, agent benchmark
+docs/              architecture, rules, case study, ROI, how it was built, AI-agent benchmark
 assets/            banner, daily flow, coverage map and app screenshots
 ```
 
